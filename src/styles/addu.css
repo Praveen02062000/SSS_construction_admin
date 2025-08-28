@@ -1,0 +1,161 @@
+.add-user-con {
+    width: 90%;
+    height: 90%;
+    margin: 20px auto;
+    background-color: rgb(255, 255, 255);
+    margin-left: 10px;
+    border-radius: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.addu-head {
+    width: 90%;
+    display: flex;
+    align-items: center;
+    height: 4rem;
+    border-bottom: 1px solid rgb(223, 223, 223);
+}
+
+.addu-body {
+    width: 90%;
+    background-color: rgba(0, 255, 255, 0);
+    height: 100vh;
+    margin-top: 10px;
+    display: flex;
+    flex-direction: row;
+}
+
+.addu-head h3 {
+    font-family: var(--normalFont);
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.addu-body .left-con {
+    width: 100%;
+    height: 100%;
+    background-color: rgb(0, 0, 107);
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    flex-direction: column;
+    position: relative;
+}
+
+.addu-body .right-con {
+    width: 50%;
+    height: 100%;
+    background-color: rgba(0, 255, 255, 0);
+}
+
+.inner-left-con {
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.inner-left-con h1 {
+    font-family: var(--titleFont);
+}
+
+.inner-left-con p {
+    font-size: 12px;
+}
+
+.inner-left-con div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.acount-form {
+    width: 40%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+    flex-direction: column;
+}
+
+
+/* .email-c {
+    color: white;
+    width: 90%;
+}
+
+.email-c label {
+    color: white;
+    font-size: 12px;
+}
+
+.acount-form input {
+    color: white;
+    border-bottom: 2px solid white;
+    width: 100%;
+} */
+
+.acount-form button {
+    margin-top: 20px;
+}
+
+.img-con-acc {
+    position: absolute;
+    bottom: 0rem;
+    left: 1rem;
+
+}
+
+.img-con-acc img {
+    width: 350px;
+}
+
+
+.email-con-a {
+    width: 90%;
+    margin-top: 10px;
+}
+
+
+@media only screen and (min-width:700px) and (max-width:1500px) {
+    .acount-form {
+        width: 60%;
+    }
+
+    .img-con-acc img {
+        width: 200px;
+    }
+}
+
+@media only screen and (min-width:270px) and (max-width:700px) {
+    .acount-form {
+        width: 90%;
+    }
+
+    .img-con-acc img {
+        width: 150px;
+    }
+
+    .addu-body {
+        width: 100%;
+    }
+
+    .add-user-con {
+        width: 95%;
+    }
+
+    .addu-body .left-con {
+        height: 95%;
+        background-color: rgb(0, 82, 110);
+    }
+
+    .addu-head h3 {
+        font-family: var(--normalFont);
+        font-size: 16px;
+        font-weight: 700;
+    }
+}

@@ -1,0 +1,503 @@
+.main-chat-con {
+    width: 95%;
+    height: 98%;
+    background-color: rgba(0, 255, 255, 0);
+    margin: 10px auto;
+    margin-left: 10px;
+    border-radius: 30px;
+    padding: 10px;
+    display: flex;
+}
+
+.client-list {
+    width: 20%;
+    height: 100%;
+    background-color: rgba(127, 255, 212, 0);
+
+}
+
+.msg {
+    width: 70%;
+    margin-left: 20px;
+    border-left: 1px solid rgb(204, 204, 204);
+    background-color: rgba(0, 255, 255, 0);
+    height: 100%;
+    position: relative;
+}
+
+.empty-msg {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    color: blue;
+}
+
+.non-empty-msg {
+    width: 100%;
+    height: 100%;
+}
+
+.msg-head {
+    width: 100%;
+    height: 75px;
+    background-color: rgb(255, 255, 255);
+    margin-left: 20px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.msg-head .clt-main {
+    display: flex;
+    align-items: start;
+    flex-direction: column;
+}
+
+.client-name {
+    font-size: 30px;
+    font-weight: 600;
+}
+
+.client-mail {
+    font-size: 13px;
+
+}
+
+.menu-icon {
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+
+.menu-icon:hover {
+    background-color: rgb(234, 234, 234);
+    cursor: pointer;
+}
+
+.clt-menu {
+    position: relative;
+}
+
+.menu-box {
+    width: 150px;
+    height: 60px;
+    background-color: rgb(255, 255, 255);
+    position: absolute;
+    top: 3rem;
+    right: 1rem;
+    box-shadow: 1px 1px 10px rgb(202, 202, 202);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.menu-box span {
+    width: 80%;
+
+    text-align: center;
+    padding: 5px 0px;
+}
+
+.menu-box span:hover {
+    background-color: rgb(240, 240, 240);
+    cursor: pointer;
+}
+
+.msg-body {
+    width: 100%;
+    height: 30rem;
+    display: flex;
+    flex-direction: row;
+
+}
+
+.logo-side {
+    background-color: rgba(0, 255, 255, 0);
+    width: 4rem;
+    height: 100%;
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    margin-left: 20px;
+}
+
+.msg-person-dp {
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: aquamarine;
+    border-radius: 50%;
+    margin-top: 2rem;
+}
+
+.msg-person-dp span {
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.msg-side {
+    width: 100%;
+    height: 20rem;
+    background-color: rgba(0, 255, 255, 0);
+}
+
+.msg-text {
+    box-shadow: 0px 0px 10px lightgray;
+    padding: 5px;
+    margin-top: 2rem;
+    text-align: justify;
+}
+
+.msg-text p {
+    font-size: 15px;
+}
+
+.msg-img {
+    box-shadow: 0px 0px 10px lightgray;
+    padding: 5px;
+    margin-top: 1rem;
+}
+
+.msg-img img {
+    width: 300px;
+}
+
+.download-msg-img {
+    margin-top: 10px;
+}
+
+.date-tinme-msg {
+    margin-top: 10px;
+}
+
+.compo-btn-btn {
+    width: 160px;
+    height: 50px;
+    border: 1px solid rgb(235, 235, 235);
+    background-color: white;
+    border-radius: 30px;
+    box-shadow: 0px 0px 10px rgb(199, 251, 255);
+}
+
+.compo-btn {
+    margin-left: 20px;
+}
+
+.compo-btn-btn:hover {
+    background-color: rgb(2, 90, 255);
+    color: white;
+}
+
+.compo-con {
+    background-color: rgba(127, 255, 212, 0);
+    position: absolute;
+    width: 100%;
+    bottom: 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.inner-box {
+    width: 40rem;
+    box-shadow: 0px 0px 10px rgb(121, 121, 121);
+    height: 35rem;
+    background-color: rgb(255, 255, 255);
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    border-radius: 20px;
+}
+
+.compo-box {
+    position: relative;
+    height: 100%;
+}
+
+.box-head {
+    width: 100%;
+    height: 2rem;
+    background-color: rgb(0, 22, 119);
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: white;
+}
+
+.box-head-title {
+    margin-left: 20px;
+}
+
+.box-close {
+    margin-right: 20px;
+}
+
+.box-subhead,
+.box-body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.send-btn button {
+    margin: 20px;
+}
+
+.box-body textarea {
+    width: 95%;
+    min-height: 380px;
+    max-height: 380px;
+    border-style: none;
+    outline: none;
+    margin-top: 5px;
+}
+
+.box-body textarea::-webkit-scrollbar {
+    width: 4px;
+}
+
+.box-subhead input {
+    background-color: transparent;
+    outline: none;
+    width: 90%;
+    border-style: none;
+
+}
+
+.box-subhead div {
+    display: flex;
+    align-items: center;
+    margin-top: 5px;
+    width: 95%;
+    border-bottom: 1px solid rgb(233, 233, 233);
+    height: 30px;
+    font-size: 14px;
+
+}
+
+.box-subhead div span {
+    width: 60px;
+    color: gray;
+}
+
+.main-chat-mb {
+    display: none;
+}
+
+@media only screen and (min-width:270px) and (max-width:700px) {
+    .main-chat-con {
+        display: none;
+    }
+
+    .main-chat-mb {
+        display: block;
+        width: 100%;
+        height: 100%;
+        background-color: rgb(255, 255, 255);
+    }
+
+    .client-list-mb {
+        width: 95%;
+        margin: 15px auto;
+    }
+
+    .msg-mb-con {
+        width: 100%;
+        /* height: 100%; */
+        background-color: rgb(255, 255, 255);
+    }
+
+    .msg-mb {
+        width: 100%;
+        height: 90%;
+        background-color: rgba(0, 255, 255, 0);
+        padding: 5px;
+    }
+
+    .msg-head-mb {
+        width: 100%;
+        height: 3rem;
+        background-color: rgba(127, 255, 212, 0.04);
+        display: flex;
+        align-items: center;
+        padding: 5px;
+        border-bottom: 1px solid rgb(236, 236, 236);
+        justify-content: space-between;
+
+    }
+
+    .msg-back {
+        width: 2.5rem;
+        height: 2.5rem;
+        background-color: rgba(211, 211, 211, 0);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .msg-back:hover {
+        background-color: rgba(211, 211, 211, 0.575);
+    }
+
+    .sub-msg-head-mb {
+        width: 100%;
+        padding-top: 10px;
+        padding-bottom: 10px;
+        background-color: rgba(0, 255, 255, 0);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-direction: row;
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    .sub-msg-head-mb .client-details,
+    .msg-date-time-mb {
+        display: flex;
+        align-items: start;
+        justify-content: center;
+        flex-direction: column;
+    }
+
+    .sub-msg-head-mb .client-details span:nth-child(1) {
+        font-size: 13px;
+        font-weight: 600;
+    }
+
+    .sub-msg-head-mb .client-details span:nth-child(2),
+    .msg-date-time-mb span {
+        font-size: 11px;
+        font-weight: 600;
+        color: gray;
+    }
+
+
+    .msg-body-mb {
+        width: 100%;
+        height: 70vh;
+        background-color: rgba(127, 255, 212, 0);
+        padding-left: 10px;
+        padding-top: 10px;
+        overflow-y: scroll;
+    }
+
+    .msg-body-mb::-webkit-scrollbar {
+        visibility: hidden;
+    }
+
+    .account-logo {
+        background-color: gray;
+        width: 2.5rem;
+        height: 2.5rem;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+    }
+
+    .msg-det,
+    .compo-btn-mb {
+        width: 100%;
+    }
+
+    .compo-btn-mb {
+        margin-top: 10px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+    }
+
+    .msg-reply-con {
+        width: 100%;
+        height: 50vh;
+        position: absolute;
+        bottom: 0;
+        background-color: rgb(255, 255, 255);
+        transition: 1s;
+        box-shadow: 0px 0px 10px rgb(136, 136, 136);
+    }
+
+    .compo-btn-mb button {
+        width: 100%;
+    }
+
+    .msg-det-1 {
+        padding: 10px;
+        width: 100%;
+    }
+
+    .msg-det-1 p {
+        font-size: 13px;
+        text-align: justify;
+    }
+
+    .msg-det-img {
+        padding: 10px;
+    }
+
+    .msg-det-img img {
+        width: 200px;
+    }
+
+    .msg-img-det {
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+        margin-top: 5px;
+    }
+
+    .msg-img-det a {
+        margin-top: 10px;
+        font-size: 13px;
+    }
+
+    .msg-reply-con .box-head {
+        border-radius: 0px;
+    }
+
+    .msg-reply-con .box-body {
+        height: 70%;
+    }
+
+    .msg-reply-con textarea {
+        background-color: rgba(0, 255, 255, 0);
+        min-height: 90%;
+        max-height: 90%;
+    }
+
+    .msg-reply-con .send-btn {
+        width: 100%;
+        padding-left: 10px;
+        padding-right: 10px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding-bottom: 10px;
+        margin-bottom: 10px;
+    }
+
+    .msg-reply-con .send-btn button {
+        margin: 0px;
+        width: 100%;
+    }
+
+
+}

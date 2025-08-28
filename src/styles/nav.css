@@ -1,0 +1,77 @@
+.main-navbar {
+    background-color: rgba(0, 255, 255, 0);
+}
+
+.desk-nav {
+    margin-top: 5rem;
+    height: 100%;
+}
+
+.nav {
+    display: flex;
+    background-color: rgba(127, 255, 212, 0);
+    flex-direction: column;
+}
+
+.nav div {
+    margin-top: 20px;
+    background-color: rgba(0, 0, 255, 0);
+    height: 45px;
+    margin-right: 5px;
+    display: flex;
+    align-items: center;
+    padding: 5px;
+    border-radius: 10px;
+    font-family: var(--normalFont);
+}
+
+.nav div:hover {
+    background-color: #e5f7ff;
+    cursor: default;
+}
+
+.nav div span {
+    font-size: 13px;
+    font-weight: 600;
+    margin-left: 5px;
+}
+
+.logout-con {
+    position: absolute;
+    bottom: 3rem;
+}
+
+
+@media only screen and (min-width:270px) and (max-width:700px) {
+    .desk-nav {
+        display: none;
+    }
+
+    .mb-nav-mini {
+        background-color: rgb(0, 5, 73);
+        flex-direction: row;
+        display: flex;
+        justify-content: space-evenly;
+        width: 100%;
+        align-items: center;
+    }
+
+    .mb-nav-mini div {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        cursor: default;
+        justify-content: center;
+        color: white;
+
+    }
+
+    .mb-nav-mini div span {
+        font-size: 9px;
+        font-weight: 600;
+    }
+
+    .mb-nav {
+        width: 100%;
+    }
+}

@@ -1,0 +1,68 @@
+.Input-con {
+    display: flex;
+    align-items: start;
+    flex-direction: column;
+    width: 100%;
+    font-family: var(--normalFont);
+
+}
+
+.inner-input {
+    border-bottom: 1px solid rgb(255, 255, 255);
+    background-color: rgba(255, 255, 255, 0.237);
+    height: 55px;
+    padding-left: 10px;
+    width: 100%;
+    padding-bottom: 10px;
+    position: relative;
+}
+
+
+.Input-con input {
+    width: 100%;
+    background-color: transparent;
+    outline: none;
+    border-style: none;
+    font-size: 14px;
+    position: relative;
+    bottom: .2rem;
+}
+
+.Input-con input:active {
+    background-color: transparent;
+}
+
+.Input-con input:focus {
+    background-color: transparent;
+}
+
+.Input-con input::after {
+    background-color: transparent;
+
+}
+
+.err-help-text {
+    margin-top: 10px;
+}
+
+.Input-con span {
+    transition: .5s;
+}
+
+.label-blur {
+    position: relative;
+    top: .9rem;
+    font-size: 13px;
+}
+
+.label-focus {
+    position: relative;
+    top: 0rem;
+    font-size: 10px;
+}
+
+.pass-show {
+    position: absolute;
+    top: .7rem;
+    right: 1rem;
+}

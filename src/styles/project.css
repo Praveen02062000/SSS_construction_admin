@@ -1,0 +1,137 @@
+.project-con,
+.pro-home,
+.project-view {
+    width: 95%;
+    height: 95%;
+    margin: 20px auto;
+    margin-left: 10px;
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    flex-direction: column;
+}
+
+.p-main-head {
+    width: 95%;
+    margin-left: 20px;
+    height: 3rem;
+    display: flex;
+    align-items: center;
+    color: rgb(0, 0, 0);
+    border-bottom: 1px solid rgb(228, 228, 228);
+
+}
+
+.p-main-head h1 {
+    font-size: 19px;
+}
+
+.p-subhead {
+    width: 95%;
+    background-color: rgb(248, 252, 255);
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 10px;
+}
+
+.p-subhead button {
+    margin-left: 20px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.p-subhead input {
+    background-color: transparent;
+    border: 1px solid rgb(0, 26, 176);
+    border-radius: 10px;
+    width: 300px;
+    height: 35px;
+    padding-left: 30px;
+    color: rgb(0, 4, 77);
+    outline: none;
+    font-size: 13px;
+}
+
+.p-input-con {
+    display: flex;
+    align-items: center;
+
+}
+
+.p-main-con {
+    width: 95%;
+    background-color: rgba(236, 236, 236, 0.217);
+    height: 80%;
+    margin-top: 10px;
+    border-radius: 10px;
+}
+
+.project-single {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    background-color: white;
+    margin: 5px;
+    padding: 10px;
+    cursor: default;
+    border-radius: 10px;
+}
+
+.p-s-top {
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+.p-s-top .p-title-con {
+    margin-left: 30px;
+}
+
+.project-single:hover {
+    background-color: rgb(9, 0, 78);
+    color: white;
+}
+
+.project-single:hover>.p-s-bottom button {
+    color: white;
+    border: 1px solid lightgray;
+}
+
+
+
+.project-single span {
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.project-single img {
+    width: 70px;
+    height: 70px;
+    border-radius: 10px;
+}
+
+.p-s-bottom {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.p-s-bottom button {
+    width: 20%;
+    margin-left: 2%;
+    height: 35px;
+    border-style: none;
+    border-bottom: 1px solid lightgray;
+    background-color: transparent;
+    outline: none;
+    border-radius: 10px;
+    transition: .5s;
+}
+
+.p-s-bottom button:hover {
+    box-shadow: 0px 0px 10px lightblue;
+}

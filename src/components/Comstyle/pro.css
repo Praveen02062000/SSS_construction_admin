@@ -1,0 +1,88 @@
+.pro-view-main {
+    width: 95%;
+    height: 95%;
+    margin: 20px auto;
+    margin-left: 10px;
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    align-items: start;
+    justify-content: start;
+    flex-direction: column;
+}
+
+.pro-view-head {
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+}
+
+.pro-view-head .pro-back-btn {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+}
+
+.pro-view-head .pro-back-btn:hover {
+    background-color: lightcyan;
+}
+
+.pro-view-head div {
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+
+.pro-view-title {
+    margin-left: 30px;
+    color: gray;
+}
+
+.pro-view-thumb {
+    width: 95%;
+}
+
+.pro-view-body {
+    width: 95%;
+    height: 90%;
+    overflow-y: scroll;
+    padding-left: 5rem;
+
+}
+
+.pro-view-body h1 {
+    font-family: var(--titleFont);
+    font-size: 28px;
+    color: blue;
+}
+
+.pro-view-big-title {
+    margin-top: 1rem;
+}
+
+.pro-view-body::-webkit-scrollbar {
+    visibility: hidden;
+}
+
+.pro-view-thumb img {
+    width: 100%;
+}
+
+
+.dates {
+    display: flex;
+    flex-direction: column;
+}
+
+.dates span {
+    font-size: 12px;
+    color: gray;
+}
+
+.pro-view-des p {
+    text-align: justify;
+}
+
+.pre-inner-gallery {
+    display: flex;
+    flex-direction: column;
+}

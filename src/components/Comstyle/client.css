@@ -1,0 +1,98 @@
+.search-clt {
+    background-color: rgb(12, 0, 86);
+    height: 45px;
+    border-radius: 10px;
+    padding-left: 20px;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+}
+
+.search-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.search-clt input {
+    height: 90%;
+    font-size: 14px;
+    padding-left: 10px;
+    border-style: none;
+    outline: none;
+    background-color: transparent;
+    color: rgb(255, 255, 255);
+}
+
+.search-clt input::placeholder {
+    color: white;
+}
+
+.logo-dp {
+    width: 55px;
+    height: 55px;
+    color: white;
+    background-color: rgb(0, 33, 143);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+
+}
+
+.single-com {
+    margin-top: 10px;
+    height: 80px;
+    background-color: rgba(149, 255, 255, 0);
+    display: flex;
+    align-items: center;
+    padding: 5px;
+    border-radius: 10px;
+    cursor: default;
+}
+
+.single-com:hover {
+    background-color: rgb(245, 245, 245);
+}
+
+.logo-dp h2 {
+    font-family: var(--normlFont);
+    font-size: 20px;
+}
+
+.details-clt {
+    height: 100%;
+    display: flex;
+    align-items: start;
+    justify-self: center;
+    flex-direction: column;
+    background-color: rgba(0, 128, 0, 0);
+    padding-left: 10px;
+    margin-left: 10px;
+    width: 70%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.details-clt p {
+    top: .7rem;
+    position: relative;
+    color: rgb(240, 0, 40);
+    font-size: 13px;
+}
+
+.details-clt h6 {
+    position: relative;
+    top: 1rem;
+    font-size: 12px;
+}
+
+.status {
+    width: 10px;
+    height: 10px;
+    background-color: rgb(0, 243, 0);
+    border-radius: 50%;
+}
+
+.status-clt {
+    width: 30px;
+}
